@@ -3,3 +3,7 @@ __pycache__/
 /ref-java/
 /ref-cpp/
 /TEACHER.md
+build/
+.gradle/
+results/
+.idea/
